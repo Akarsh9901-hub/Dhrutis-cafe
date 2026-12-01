@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  /* Official Black & Gold Palette */
+  --color-brand-primary-black: #080808;
+  --color-brand-secondary-black: #17130E;
+  --color-brand-deep-black: #030303;
+  --color-brand-card-black: #120F0B;
+  --color-brand-gold: #C99A43;
+  --color-brand-champagne-gold: #E7C477;
+  --color-brand-antique-gold: #9B7428;
+  --color-brand-primary-text: #F8F4EC;
+  --color-brand-secondary-text: #B9AA91;
+  --color-brand-muted-text: #877B68;
+
+  /* Warm Ivory Palette */
+  --color-brand-warm-ivory: #F5F0E8;
+  --color-brand-warm-ivory-dark: #EAE1D2;
+  --color-brand-warm-ivory-text: #261F17;
+
+  /* Typography Variables */
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-editorial: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+
+  /* Semantic UI Tokens */
+  --background: #080808;
+  --foreground: #F8F4EC;
+  --card: #17130E;
+  --card-foreground: #F8F4EC;
+  --muted: #B9AA91;
+  --accent: #C99A43;
+  --accent-light: #E7C477;
+  --border: rgba(201, 154, 67, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+/* Editorial quote/accent helper */
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+/* Custom Gold Gradient Utilites */
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #E7C477 0%, #C99A43 50%, #9B7428 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #F5F0E8 0%, #E7C477 45%, #C99A43 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-gold-subtle {
+  border-color: rgba(201, 154, 67, 0.22);
+}
+
+.gold-glow {
+  box-shadow: 0 0 25px rgba(201, 154, 67, 0.2);
+}
+
+.gold-glow-sm {
+  box-shadow: 0 0 12px rgba(201, 154, 67, 0.15);
+}
